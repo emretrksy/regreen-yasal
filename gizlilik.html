@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReGreen — Gizlilik Politikası</title>
+<style>
+:root{--bg:#f6f8f5;--fg:#1d2b24;--muted:#5d6d64;--card:#ffffff;--line:#d9e2dc;--accent:#2f9e6b;--note:#fff6e0;--noteline:#e7b84a}
+@media (prefers-color-scheme:dark){:root{--bg:#121a16;--fg:#e8efe9;--muted:#9fb0a6;--card:#1a241f;--line:#2c3a33;--accent:#4fd197;--note:#2e2814;--noteline:#9a7a2a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+main{max-width:820px;margin:0 auto;padding:24px 16px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;font-size:14px}
+nav a{color:var(--accent);text-decoration:none;font-weight:600}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px 24px}
+h1{font-size:1.7rem;line-height:1.25;margin:20px 0 6px}
+h2{font-size:1.2rem;margin:30px 0 8px;padding-top:12px;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:20px 0 6px}
+a{color:var(--accent)}
+code{font-size:.92em;background:var(--bg);padding:1px 5px;border-radius:5px}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--note);border-left:4px solid var(--noteline);border-radius:8px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.93rem;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:var(--bg)}
+ul{padding-left:22px}
+footer{color:var(--muted);font-size:13px;text-align:center;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="index.html">← Tüm metinler</a><a href="privacy.html" hreflang="en">English</a></nav>
+<article>
+<blockquote>
+<p><strong>⚠️ Yayın öncesi not (yayında kaldırın):</strong> Bu metin hukuki tavsiye değildir; bir şablondur. Yayından önce bir hukukçuya (KVKK/GDPR) gözden geçirtin, köşeli parantezli yer tutucuları (<code>[GELİŞTİRİCİ ADI]</code>, <code>[İLETİŞİM E-POSTASI]</code>, <code>[ADRES]</code>, <code>[GİZLİLİK POLİTİKASI URL]</code>, <code>[TARİH]</code>) doldurun. Özellikle kontrol edin: (1) LevelPlay panelinde gerçekten etkinleştirdiğiniz reklam ağlarının listesi (bölüm 5), (2) Unity Analytics'in güncel veri saklama süresi ile buradaki "25 ay" (bölüm 7), (3) VERBİS kaydı yükümlülüğünüz ve AB'de temsilci (GDPR md. 27) atama ihtiyacınız. Notu kaldırmak için: <code>python build_html.py --yayin</code>.</p>
+</blockquote>
+<h1 id="regreen-gizlilik-politikas-ve-aydnlatma-metni">ReGreen — Gizlilik Politikası ve Aydınlatma Metni</h1>
+<p><strong>Sürüm 1 · Son güncelleme: [TARİH]</strong></p>
+<p>Bu metin, ReGreen mobil oyununu ("<strong>Oyun</strong>") oynarken kişisel verilerinin nasıl işlendiğini; 6698 sayılı Kişisel Verilerin Korunması Kanunu ("<strong>KVKK</strong>") madde 10 kapsamındaki aydınlatma yükümlülüğü, AB Genel Veri Koruma Tüzüğü ("<strong>GDPR</strong>") ve Google Play Kullanıcı Verileri politikası doğrultusunda açıklar.</p>
+<h2 id="1-veri-sorumlusu">1. Veri sorumlusu</h2>
+<p><strong>[GELİŞTİRİCİ ADI]</strong><br>
+Adres: [ADRES]<br>
+E-posta: [İLETİŞİM E-POSTASI]<br>
+Bu politikanın güncel hali: [GİZLİLİK POLİTİKASI URL]</p>
+<h2 id="2-ksaca">2. Kısaca</h2>
+<ul>
+<li><strong>Hesap yok.</strong> Oyun; adını, e-postanı, telefon numaranı, fotoğraflarını, kişilerini veya hassas konumunu (GPS) istemez ve toplamaz.</li>
+<li>Oyun ilerlemen <strong>yalnızca cihazında</strong> saklanır.</li>
+<li><strong>Analitik</strong> verisi yalnızca <strong>izin verirsen</strong> toplanır.</li>
+<li><strong>Reklamlar</strong> için reklam ağları reklam kimliğini ve cihaz bilgisini işler. <strong>Kişiselleştirilmiş reklama</strong> izin vermezsen reklamlar ilgi alanına göre seçilmez.</li>
+<li>Ödemeleri <strong>Google Play</strong> işler; kart bilgilerini biz görmeyiz.</li>
+<li>İzinlerini Oyunda <strong>Ayarlar → Gizlilik</strong> bölümünden istediğin an değiştirebilir, <strong>"Verilerimi sil"</strong> isteği gönderebilirsin.</li>
+<li>Oyun <strong>13 yaş altındaki çocuklara yönelik değildir</strong>.</li>
+</ul>
+<h2 id="3-hangi-verileri-isliyoruz">3. Hangi verileri işliyoruz?</h2>
+<h3 id="31-cihaznda-saklanan-oyun-verileri">3.1 Cihazında saklanan oyun verileri</h3>
+<p>Oyun ilerlemen (kaynaklar, binalar, görevler, albüm, ayarlar, dil), izin tercihlerin ve tarihleri, teslim edilen satın alma siparişlerinin numaraları (aynı siparişin iki kez verilmemesi için, son 200 sipariş) cihazının uygulamaya özel depolama alanında tutulur. Bu veriler bize gönderilmez.</p>
+<h3 id="32-analitik-verileri-yalnzca-iznin-varsa">3.2 Analitik verileri (yalnızca iznin varsa)</h3>
+<p>İzin verirsen <strong>Unity Gaming Services Analytics</strong> (Unity Technologies) aracılığıyla şunlar toplanır:</p>
+<ul>
+<li><strong>Oyun içi olaylar:</strong> ilk açılış, oturum başlangıcı ve süresi, öğretici görev adımları, bina kurma/yükseltme, bölge/istasyon/araştırma, vadi tamamlama ve seyahat, hayvan kurtarma, harita seferleri, günlük görev, giriş ödülü, sezon ilerlemesi, kaynak kazanım/harcama özetleri, çevrimdışı kazanç, açılan ekranlar, mağaza ve teklif görüntüleme, satın alma başlatma/tamamlama (ürün, fiyat, para birimi), reklam teklifleri ve ödülleri, reklam gösterim geliri, ayar ve izin değişiklikleri, oyun içi hata mesajları.</li>
+<li><strong>Cihaz ve uygulama bilgisi:</strong> cihaz modeli, işletim sistemi sürümü, dil, uygulama sürümü, saat dilimi, ekran bilgisi.</li>
+<li><strong>Tanımlayıcılar:</strong> Unity'nin oluşturduğu rastgele kurulum kimliği (reklam kimliği analitik için kullanılmaz).</li>
+<li><strong>Yaklaşık konum:</strong> IP adresinden türetilen ülke/bölge. IP adresi Unity tarafından bu amaçla işlenir.</li>
+<li><strong>Satın alma işlemi verileri:</strong> Unity IAP, analitik açıksa satın alma işlemini (ürün, fiyat, sipariş numarası, Google Play makbuzu) Unity Analytics'e gelir raporu olarak gönderir.</li>
+</ul>
+<h3 id="33-reklam-verileri">3.3 Reklam verileri</h3>
+<p>Oyun reklamları <strong>Unity LevelPlay</strong> (Unity Technologies / ironSource) aracılık platformu ve bağlı reklam ağları üzerinden gösterir. Reklam göstermek, sıklığı sınırlamak, gösterimi ve geliri ölçmek, dolandırıcılığı önlemek ve (iznin varsa) kişiselleştirmek için şunlar işlenir: <strong>Android reklam kimliği</strong>, IP adresi (ve bundan türetilen yaklaşık konum), cihaz modeli, işletim sistemi, dil, operatör, uygulama sürümü, reklam etkileşimleri (gösterim, tıklama, izleme süresi) ve çökme/performans verileri.</p>
+<ul>
+<li><strong>Kişiselleştirilmiş reklam iznin yoksa</strong> reklam ağlarına "rıza yok" ve ABD eyalet yasaları için "satma/paylaşma" itirazı bildirilir; reklamlar ilgi alanına göre seçilmez. Reklamlar yine de gösterilebilir ve yukarıdaki veriler reklamı sunmak, ölçmek ve dolandırıcılığı önlemek için işlenmeye devam eder.</li>
+<li>Oyun çocuklara yönelik olarak işaretlenmez (COPPA bayrağı kapalı); 13 yaş altı kullanıcılar hedeflenmez.</li>
+<li>Reklam kimliğini cihazının <strong>Ayarlar → Google → Reklamlar</strong> bölümünden sıfırlayabilir veya silebilirsin.</li>
+</ul>
+<h3 id="34-satn-alma-verileri">3.4 Satın alma verileri</h3>
+<p>Gerçek parayla yapılan satın alımları <strong>Google Play Faturalandırma</strong> işler. Ödeme bilgilerini Google toplar ve kendi gizlilik politikasına göre işler; biz kart bilgilerini görmeyiz. Satın almanın geçerli olup olmadığını kontrol etmek ve ürünü teslim etmek için Google Play'den gelen sipariş bilgisini (ürün, sipariş numarası, makbuz) kullanırız. Unity IAP, mağaza bağlantısı ve satın alma sorunlarını teşhis etmek için Unity'ye teknik olay verisi gönderebilir.</p>
+<h3 id="35-hata-ve-cokme-verileri">3.5 Hata ve çökme verileri</h3>
+<ul>
+<li>Analitik iznin varsa oyun içi hata mesajları (hata metni ve kod konumu, uygulama sürümü) Unity Analytics'e gönderilir.</li>
+<li>Çökme raporlaması açıksa (<strong>Unity Cloud Diagnostics</strong>), Oyun çöktüğünde çökme raporu (yığın izi, cihaz modeli, işletim sistemi, uygulama sürümü) Unity'ye gönderilir.</li>
+<li>Android, Google Play Console'a (Android vitals) çökme ve "uygulama yanıt vermiyor" istatistiklerini kendi ayarlarına göre iletir; bu, Google'ın işlemesidir.</li>
+</ul>
+<h3 id="36-saat-dogrulama">3.6 Saat doğrulama</h3>
+<p>Hile ve saat değiştirmeyi önlemek için Oyun, internet varken saati doğrulamak üzere <code>google.com</code>, <code>cloudflare.com</code> veya <code>apple.com</code> adreslerine basit bir istek gönderir ve yalnızca yanıtın tarih bilgisini okur. Bu sunucular, her internet isteğinde olduğu gibi, teknik olarak IP adresini ve standart istek bilgilerini görür. Bu istekle başka veri gönderilmez.</p>
+<h3 id="37-bize-yazarsan">3.7 Bize yazarsan</h3>
+<p>Bize e-posta gönderirsen e-posta adresin, adın (paylaşırsan) ve mesajın içeriği yalnızca talebini yanıtlamak için işlenir.</p>
+<h2 id="4-amaclar-ve-hukuki-sebepler">4. Amaçlar ve hukuki sebepler</h2>
+<table>
+<thead>
+<tr>
+<th>Amaç</th>
+<th>Veriler</th>
+<th>KVKK (md. 5–6)</th>
+<th>GDPR (md. 6)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oyunu sunmak, ilerlemeni cihazında saklamak</td>
+<td>Cihazdaki oyun verileri</td>
+<td>Sözleşmenin kurulması ve ifası (md. 5/2-c)</td>
+<td>Sözleşmenin ifası (6/1-b)</td>
+</tr>
+<tr>
+<td>Satın alımları doğrulamak ve teslim etmek</td>
+<td>Sipariş bilgisi</td>
+<td>Sözleşmenin ifası (md. 5/2-c)</td>
+<td>Sözleşmenin ifası (6/1-b)</td>
+</tr>
+<tr>
+<td>Analitik: oyunu iyileştirmek, dengeyi ve hataları anlamak</td>
+<td>Bölüm 3.2</td>
+<td><strong>Açık rıza</strong> (md. 5/1)</td>
+<td><strong>Rıza</strong> (6/1-a)</td>
+</tr>
+<tr>
+<td>Kişiselleştirilmiş reklam</td>
+<td>Bölüm 3.3</td>
+<td><strong>Açık rıza</strong> (md. 5/1)</td>
+<td><strong>Rıza</strong> (6/1-a)</td>
+</tr>
+<tr>
+<td>Kişiselleştirilmemiş reklam, reklam ölçümü, sıklık sınırı, dolandırıcılığı önleme</td>
+<td>Bölüm 3.3</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+<td>Meşru menfaat (6/1-f): ücretsiz oyunu reklamla finanse etmek ve kötüye kullanımı önlemek</td>
+</tr>
+<tr>
+<td>Çökme raporları, saat doğrulama, güvenlik</td>
+<td>Bölüm 3.5–3.6</td>
+<td>Meşru menfaat (md. 5/2-f)</td>
+<td>Meşru menfaat (6/1-f): oyunun çalışmasını ve adilliğini sağlamak</td>
+</tr>
+<tr>
+<td>Taleplerini yanıtlamak, yasal yükümlülükler</td>
+<td>İletişim verileri</td>
+<td>Hukuki yükümlülük / meşru menfaat (md. 5/2-ç, f)</td>
+<td>Hukuki yükümlülük / meşru menfaat (6/1-c, f)</td>
+</tr>
+</tbody>
+</table>
+<p>Rızanı istediğin zaman geri alabilirsin (Ayarlar → Gizlilik); geri alma, önceki işlemenin hukuka uygunluğunu etkilemez. Meşru menfaate dayanan işlemelere itiraz etme hakkın vardır (bölüm 9).</p>
+<h2 id="5-verileri-kimlerle-paylasyoruz">5. Verileri kimlerle paylaşıyoruz?</h2>
+<p>Verileri satmayız. Aşağıdaki alıcılarla, yalnızca yukarıdaki amaçlarla paylaşılır:</p>
+<ul>
+<li><strong>Unity Technologies ApS ve bağlı şirketleri</strong> (Unity Gaming Services Analytics, Unity IAP, Unity Cloud Diagnostics, Unity LevelPlay): analitik, satın alma altyapısı, çökme raporları ve reklam aracılığı. Unity Gizlilik Politikası: https://unity.com/legal/privacy-policy</li>
+<li><strong>LevelPlay üzerinden reklam ağları:</strong> [ETKİN REKLAM AĞLARI — ör. Unity Ads, Google AdMob, AppLovin, Meta Audience Network, Liftoff (Vungle), Mintegral, Pangle; LevelPlay panelindeki listeye göre güncelleyin]. Bu ağlar reklam verilerini kendi gizlilik politikalarına göre işler.</li>
+<li><strong>Google LLC / Google Ireland Ltd.</strong> (Google Play Faturalandırma, Google Play Console): ödeme, sipariş doğrulama, uygulama dağıtımı ve istatistikleri. Google Gizlilik Politikası: https://policies.google.com/privacy</li>
+<li><strong>Saat doğrulama sunucuları</strong> (Google, Cloudflare, Apple): yalnızca teknik bağlantı bilgisi (bölüm 3.6).</li>
+<li><strong>Yetkili kamu kurumları:</strong> hukuken zorunlu olduğunda.</li>
+</ul>
+<h2 id="6-yurt-dsna-aktarm">6. Yurt dışına aktarım</h2>
+<p>Unity, Google ve reklam ağlarının sunucuları Türkiye dışında (AB, ABD ve diğer ülkeler) bulunabilir. Bu nedenle verilerin yurt dışına aktarılır. Aktarım; KVKK madde 9 kapsamında ilgili hizmet sağlayıcılarla yapılan <strong>standart sözleşmeler</strong> veya (isteğe bağlı izinler için) <strong>açık rızan</strong>, GDPR kapsamında ise <strong>AB Standart Sözleşme Maddeleri</strong> ve/veya <strong>AB–ABD Veri Gizliliği Çerçevesi</strong> gibi uygun güvenceler ile yapılır.</p>
+<h2 id="7-saklama-sureleri">7. Saklama süreleri</h2>
+<table>
+<thead>
+<tr>
+<th>Veri</th>
+<th>Süre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cihazdaki oyun verileri</td>
+<td>Oyunu silene veya "Verilerimi sil → cihazdaki tüm veriler" seçeneğini kullanana kadar</td>
+</tr>
+<tr>
+<td>Analitik verileri (Unity)</td>
+<td>Toplandığı tarihten itibaren en fazla <strong>25 ay</strong>; silme talebinde daha erken</td>
+</tr>
+<tr>
+<td>Reklam verileri</td>
+<td>İlgili reklam ağının saklama politikasına göre</td>
+</tr>
+<tr>
+<td>Satın alma kayıtları</td>
+<td>Google Play'in ve vergi mevzuatının öngördüğü süre</td>
+</tr>
+<tr>
+<td>Çökme raporları (Unity)</td>
+<td>Unity'nin saklama politikasına göre, en fazla 12 ay</td>
+</tr>
+<tr>
+<td>E-posta yazışmaları</td>
+<td>Talebin sonuçlandırılmasından itibaren 2 yıl</td>
+</tr>
+</tbody>
+</table>
+<p>Süre dolduğunda veriler silinir, yok edilir veya anonim hale getirilir.</p>
+<h2 id="8-tercihlerin">8. Tercihlerin</h2>
+<ul>
+<li><strong>İlk açılışta</strong> Kullanım Koşulları ve bu politikayı kabul etmen istenir; <strong>analitik</strong> ve <strong>kişiselleştirilmiş reklam</strong> izinleri ayrı ve isteğe bağlıdır, varsayılan olarak kapalıdır. Reddetsen de oyunu oynayabilirsin.</li>
+<li><strong>Ayarlar → Gizlilik:</strong> izinleri değiştir, metinleri yeniden oku, "Verilerimi sil".</li>
+<li><strong>Android:</strong> Ayarlar → Google → Reklamlar → reklam kimliğini sıfırla veya sil.</li>
+</ul>
+<h2 id="9-haklarn">9. Hakların</h2>
+<p>KVKK madde 11 ve GDPR madde 15–22 uyarınca şu haklara sahipsin: kişisel verilerinin işlenip işlenmediğini öğrenme ve bilgi talep etme (erişim), işleme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, verilerin aktarıldığı üçüncü kişileri bilme, eksik veya yanlış verilerin <strong>düzeltilmesini</strong>, verilerin <strong>silinmesini</strong> veya yok edilmesini isteme, bu işlemlerin aktarılan üçüncü kişilere bildirilmesini isteme, <strong>işlemenin kısıtlanmasını</strong> isteme, <strong>veri taşınabilirliği</strong>, meşru menfaate dayanan işlemeye ve otomatik sistemlerle analiz sonucu aleyhine bir sonucun ortaya çıkmasına <strong>itiraz etme</strong>, <strong>rızanı geri alma</strong> ve kanuna aykırı işleme nedeniyle zarara uğrarsan zararın giderilmesini talep etme.</p>
+<p><strong>Nasıl başvurulur:</strong> Silme ve izinler için Oyundaki <strong>Ayarlar → Gizlilik</strong> bölümünü kullanabilir veya <strong>[İLETİŞİM E-POSTASI]</strong> adresine yazabilirsin. Hesap sistemi olmadığından seni tanıyabilmemiz için gerekirse Oyundaki bilgileri (ör. ilk açılış tarihi) isteyebiliriz. Başvurunu en geç <strong>30 gün</strong> içinde ücretsiz sonuçlandırırız (KVKK md. 13; GDPR'da bir ay).</p>
+<p><strong>Şikâyet hakkı:</strong> Türkiye'de <strong>Kişisel Verileri Koruma Kurulu</strong>'na (www.kvkk.gov.tr), AB/AEA'da ikamet ettiğin ülkenin veri koruma otoritesine şikâyette bulunabilirsin.</p>
+<h2 id="10-verilerini-silme">10. Verilerini silme</h2>
+<ul>
+<li><strong>Oyun içinden:</strong> Ayarlar → Gizlilik → <strong>Verilerimi sil</strong></li>
+<li><em>Analitik verilerimi sil:</em> analitik kapatılır ve Unity Analytics'e bu kuruluma ait verilerin silinmesi için istek gönderilir (internet yoksa sonraki açılışlarda tekrar denenir).</li>
+<li><em>Analitik + cihazdaki tüm veriler:</em> ek olarak cihazdaki oyun kaydın ve ayarların kalıcı olarak silinir. Geri alınamaz.</li>
+<li><strong>E-posta ile:</strong> [İLETİŞİM E-POSTASI] adresine "ReGreen veri silme" konulu bir e-posta gönder.</li>
+<li><strong>Uygulamayı kaldırmak</strong> cihazdaki tüm oyun verilerini siler.</li>
+<li>Reklam ağlarındaki veriler için reklam kimliğini sıfırla/sil; ilgili ağlara doğrudan da başvurabilirsin.</li>
+</ul>
+<h2 id="11-cocuklar">11. Çocuklar</h2>
+<p>Oyun 13 yaş altındaki çocuklara yönelik değildir ve bilerek 13 yaş altındaki çocuklardan kişisel veri toplamayız. 13 yaş altındaki bir çocuğun verisinin işlendiğini düşünüyorsan bize yaz; veriyi sileriz. AB'de dijital rıza yaşının (ülkeye göre 13–16) altındaki kullanıcıların isteğe bağlı izinleri ebeveynleri tarafından verilmelidir.</p>
+<h2 id="12-guvenlik">12. Güvenlik</h2>
+<p>Unity, Google ve reklam ağlarıyla veri alışverişi şifreli bağlantılar (HTTPS/TLS) üzerinden yapılır. Cihazdaki oyun kaydı uygulamaya özel alanda tutulur ve diğer uygulamalar tarafından okunamaz. Hiçbir sistem tamamen güvenli değildir; bir veri ihlali olursa yasaların öngördüğü şekilde Kurul'a ve sana bildiririz.</p>
+<h2 id="13-degisiklikler">13. Değişiklikler</h2>
+<p>Bu politikayı güncelleyebiliriz. Önemli bir değişiklikte sürüm numarası artar ve Oyun seni yeni sürümü okuyup kabul etmeye çağırır. Güncel sürüm her zaman [GİZLİLİK POLİTİKASI URL] adresindedir.</p>
+<h2 id="14-iletisim">14. İletişim</h2>
+<p><strong>[GELİŞTİRİCİ ADI]</strong> · [ADRES] · [İLETİŞİM E-POSTASI]</p>
+</article>
+<footer>ReGreen</footer>
+</main>
+</body>
+</html>
